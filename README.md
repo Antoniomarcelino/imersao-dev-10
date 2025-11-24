@@ -1,0 +1,2 @@
+Este projeto é uma aplicação web front-end interativa que funciona como uma Base de Conhecimento para tecnologias de desenvolvimento de software. A interface permite que os usuários pesquisem dinamicamente em um catálogo de linguagens, frameworks e ferramentas, exibindo cartões de informação com detalhes sobre cada tecnologia.
+O objetivo principal é fornecer uma ferramenta de consulta rápida, onde o usuário pode digitar um termo de busca e ver os resultados filtrados em tempo real, sem a necessidade de recarregar a página.
